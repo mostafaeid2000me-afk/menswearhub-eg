@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "name": "قميص كلاسيك أبيض",
+    "price": 450,
+    "oldPrice": 600,
+    "discount": "25%",
+    "category": "قمصان",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&q=80&w=500",
+    "description": "قميص قطني فاخر مناسب للمناسبات الرسمية.",
+    "sizes": ["L", "XL", "2XL", "3XL"],
+    "colors": ["أبيض", "أزرق"],
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "name": "بنطلون جينز سليم",
+    "price": 550,
+    "oldPrice": 800,
+    "discount": "31%",
+    "category": "بنطلونات",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?auto=format&fit=crop&q=80&w=500",
+    "description": "بنطلون جينز عصري بخامات عالية الجودة.",
+    "sizes": ["32", "34", "36"],
+    "colors": ["أزرق غامق", "أسود"],
+    "stock": 10
+  }
+]

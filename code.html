@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+
+<html dir="rtl" lang="ar"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&amp;family=Hanken+Grotesk:wght@400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "surface-dim": "#dadada",
+                    "tertiary-fixed-dim": "#c8c6c5",
+                    "inverse-surface": "#2f3131",
+                    "on-surface": "#1a1c1c",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#848484",
+                    "secondary-container": "#dfe0e0",
+                    "surface-container": "#eeeeee",
+                    "error-container": "#ffdad6",
+                    "on-error": "#ffffff",
+                    "primary-fixed": "#e2e2e2",
+                    "on-secondary": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "on-primary-fixed-variant": "#474747",
+                    "surface-container-low": "#f3f3f3",
+                    "outline": "#7e7576",
+                    "on-surface-variant": "#4c4546",
+                    "tertiary-fixed": "#e5e2e1",
+                    "on-primary-fixed": "#1b1b1b",
+                    "secondary-fixed-dim": "#c6c6c7",
+                    "on-secondary-container": "#616363",
+                    "on-secondary-fixed-variant": "#454747",
+                    "on-tertiary-container": "#858383",
+                    "on-error-container": "#93000a",
+                    "surface-tint": "#5e5e5e",
+                    "surface-bright": "#f9f9f9",
+                    "secondary-fixed": "#e2e2e2",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-secondary-fixed": "#1a1c1c",
+                    "surface-variant": "#e2e2e2",
+                    "primary-fixed-dim": "#c6c6c6",
+                    "on-tertiary-fixed": "#1c1b1b",
+                    "inverse-on-surface": "#f1f1f1",
+                    "on-tertiary": "#ffffff",
+                    "tertiary-container": "#1c1b1b",
+                    "secondary": "#5d5f5f",
+                    "outline-variant": "#cfc4c5",
+                    "on-background": "#1a1c1c",
+                    "inverse-primary": "#c6c6c6",
+                    "tertiary": "#000000",
+                    "on-tertiary-fixed-variant": "#474746",
+                    "background": "#f9f9f9",
+                    "primary-container": "#1b1b1b",
+                    "primary": "#000000",
+                    "surface": "#f9f9f9"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "container-max": "1440px",
+                    "stack-sm": "8px",
+                    "gutter": "24px",
+                    "unit": "4px",
+                    "stack-md": "24px",
+                    "stack-lg": "48px",
+                    "margin-mobile": "20px",
+                    "margin-desktop": "64px"
+            },
+            "fontFamily": {
+                    "headline-sm": ["IBM Plex Sans"],
+                    "label-caps": ["IBM Plex Sans"],
+                    "body-md": ["Hanken Grotesk"],
+                    "display-lg": ["IBM Plex Sans"],
+                    "body-lg": ["Hanken Grotesk"],
+                    "headline-md": ["IBM Plex Sans"],
+                    "display-lg-mobile": ["IBM Plex Sans"]
+            },
+            "fontSize": {
+                    "headline-sm": ["20px", {"lineHeight": "28px", "fontWeight": "600"}],
+                    "label-caps": ["12px", {"lineHeight": "16px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "display-lg-mobile": ["32px", {"lineHeight": "40px", "letterSpacing": "-0.01em", "fontWeight": "700"}]
+            }
+          }
+        }
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        body {
+            background-color: #f9f9f9;
+            color: #1a1c1c;
+        }
+    </style>
+</head>
+<body class="font-body-md text-body-md overflow-x-hidden">
+<!-- SideNavBar (Authority Source: JSON SideNavBar) -->
+<aside class="fixed inset-y-0 start-0 flex flex-col p-stack-md z-40 bg-surface-container-lowest dark:bg-inverse-surface h-screen w-64 border-e border-outline-variant">
+<div class="mb-stack-lg">
+<h1 class="font-headline-sm text-headline-sm font-bold text-primary dark:text-on-primary">MENS WEAR HUB</h1>
+<p class="text-secondary dark:text-secondary-fixed-dim text-xs mt-1">Admin Panel</p>
+</div>
+<nav class="flex-1 space-y-2">
+<!-- Dashboard -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container dark:hover:bg-surface-container-high rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body-md text-body-md">Dashboard</span>
+</a>
+<!-- Products (ACTIVE) -->
+<a class="flex items-center gap-3 px-4 py-3 bg-primary dark:bg-primary-fixed text-on-primary dark:text-on-primary-fixed font-bold rounded-lg scale-95 transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">inventory_2</span>
+<span class="font-body-md text-body-md">Products</span>
+</a>
+<!-- Orders -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container dark:hover:bg-surface-container-high rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined">shopping_bag</span>
+<span class="font-body-md text-body-md">Orders</span>
+</a>
+<!-- Customers -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container dark:hover:bg-surface-container-high rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined">group</span>
+<span class="font-body-md text-body-md">Customers</span>
+</a>
+<!-- Inventory -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container dark:hover:bg-surface-container-high rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined">layers</span>
+<span class="font-body-md text-body-md">Inventory</span>
+</a>
+<!-- Coupons -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container dark:hover:bg-surface-container-high rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined">sell</span>
+<span class="font-body-md text-body-md">Coupons</span>
+</a>
+<!-- Settings -->
+<a class="flex items-center gap-3 px-4 py-3 text-secondary dark:text-secondary-fixed-dim hover:bg-surface-container dark:hover:bg-surface-container-high rounded-lg transition-all group" href="#">
+<span class="material-symbols-outlined">settings</span>
+<span class="font-body-md text-body-md">Settings</span>
+</a>
+</nav>
+<div class="mt-auto pt-stack-md border-t border-outline-variant flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-surface-container-high flex items-center justify-center overflow-hidden border border-outline-variant">
+<img alt="Admin User Profile" class="w-full h-full object-cover" data-alt="A professional studio portrait of a sophisticated man with a well-groomed beard, wearing a charcoal grey tailored suit. The lighting is dramatic and high-contrast, echoing a high-end fashion editorial style. The background is a minimalist solid dark grey, emphasizing the subject's authoritative and clean appearance for a modern corporate identity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBaGrf9rLNwuGSOOM7gaNkhYlIVtlYwLnIhe6WiHsvvkD70BnKdZ8iza5TymOpsBPxVjpgEn34bT_FUzvjtHxprTOfDMOCDC8JqDJmR7VnFQ6XarGn5TmOSpg1vXoYcgVZj8vXL72ls1mhrtIeoqpSB19-RLm-Xw6DE0ZlBca6HJ27eG2JxO01VqqusM7erzw_ySAK1wfB50wmFGwhiPebEK39EB7Yhzi-jwNYuBWxjToi9TRlAzTBLFODfMt6hfQPJIzIqcKGzJtU"/>
+</div>
+<div>
+<p class="font-bold text-sm">Admin User</p>
+<p class="text-xs text-secondary">Manager</p>
+</div>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="ms-64 min-h-screen px-margin-desktop py-stack-lg">
+<!-- Header Section -->
+<header class="flex flex-row justify-between items-end mb-stack-lg border-b border-outline-variant pb-stack-md">
+<div>
+<h2 class="font-display-lg text-display-lg font-bold tracking-tighter text-primary">إدارة المنتجات</h2>
+<p class="text-secondary font-body-md mt-2">تحكم في الكتالوج الخاص بك، قم بتحديث الأسعار والمخزون بكل سهولة.</p>
+</div>
+<button class="bg-primary text-on-primary px-6 py-3 rounded-lg font-bold flex items-center gap-2 hover:opacity-90 transition-opacity">
+<span class="material-symbols-outlined">add</span>
+<span>إضافة منتج جديد</span>
+</button>
+</header>
+<!-- Stats Overview (Asymmetric Layout) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-stack-lg">
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant flex flex-col justify-between h-32">
+<span class="text-secondary font-label-caps uppercase">إجمالي المنتجات</span>
+<span class="font-display-lg text-4xl font-bold">1,284</span>
+</div>
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant flex flex-col justify-between h-32">
+<span class="text-secondary font-label-caps uppercase">المنتجات النشطة</span>
+<span class="font-display-lg text-4xl font-bold">1,150</span>
+</div>
+<div class="bg-surface-container-lowest p-stack-md border border-outline-variant flex flex-col justify-between h-32">
+<span class="text-secondary font-label-caps uppercase">خارج المخزون</span>
+<span class="font-display-lg text-4xl font-bold text-error">12</span>
+</div>
+</section>
+<!-- Filter & Search -->
+<div class="bg-surface-container-lowest border border-outline-variant p-stack-md mb-gutter flex flex-col md:flex-row gap-gutter items-center">
+<div class="relative flex-1 w-full">
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline">search</span>
+<input class="w-full bg-surface border border-outline-variant rounded-lg pr-12 pl-4 py-3 focus:outline-none focus:border-primary transition-colors font-body-md" placeholder="البحث عن طريق الاسم أو الكود..." type="text"/>
+</div>
+<div class="flex gap-4 w-full md:w-auto">
+<select class="bg-surface border border-outline-variant rounded-lg px-4 py-3 font-body-md focus:border-primary focus:outline-none">
+<option>جميع التصنيفات</option>
+<option>بدلات</option>
+<option>أحذية</option>
+<option>إكسسوارات</option>
+</select>
+<button class="border border-primary text-primary px-6 py-3 rounded-lg font-bold flex items-center gap-2 hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">filter_list</span>
+<span>تصفية</span>
+</button>
+</div>
+</div>
+<!-- Product Management Table -->
+<div class="bg-surface-container-lowest border border-outline-variant overflow-hidden">
+<table class="w-full text-start border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="px-6 py-4 text-start font-label-caps text-secondary">المنتج</th>
+<th class="px-6 py-4 text-start font-label-caps text-secondary">التصنيف</th>
+<th class="px-6 py-4 text-start font-label-caps text-secondary">السعر</th>
+<th class="px-6 py-4 text-start font-label-caps text-secondary">المخزون</th>
+<th class="px-6 py-4 text-start font-label-caps text-secondary">الحالة</th>
+<th class="px-6 py-4 text-end font-label-caps text-secondary">الإجراءات</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<!-- Row 1 -->
+<tr class="hover:bg-surface transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 bg-surface-container rounded-none overflow-hidden flex-shrink-0">
+<img alt="Premium Silk Suit" class="w-full h-full object-cover" data-alt="A high-end, charcoal grey silk business suit displayed on a minimalist white mannequin against a clean, light-grey background. The lighting is sophisticated and professional, highlighting the fine texture and precision tailoring of the fabric. The overall mood is luxurious and minimalist, fitting an elite boutique aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0RxPkB_EXGQSUGznB_MEQdReEHtYzpmCpDAnKnsLYpQN0XHCnp4RlKvaZNNvMgrgS1xZWCE6490_qBrvNNC0ExN06ylU56s7Vm8sEjRuxRlBZllK0SDFCSUyZGEvnYK07dTwvWU2lu60PO9RRbm-fOiJx50CZWl88a68QRolxtxGGZxwnx7p73rJws-5tz9N3sAKdJnEnZ8u6efdd5fPuAUD7lGkm-sGWLNIvjvm9zH9a44is3lB9okQCux-4B8FRl-09JWKbeCA"/>
+</div>
+<div>
+<p class="font-bold text-primary">بدلة حريرية إيطالية - رمادي</p>
+<p class="text-xs text-secondary">SKU: MW-8291</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md">بدلات فاخرة</td>
+<td class="px-6 py-4 font-bold">$1,200</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2 py-1 bg-surface-container-high rounded text-xs font-bold">42 قطعة</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-green-700 rounded-full"></span>
+                                مفعل
+                            </span>
+</td>
+<td class="px-6 py-4 text-end">
+<div class="flex justify-end gap-2">
+<button class="p-2 hover:bg-surface-container-highest rounded-lg text-primary transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container hover:text-error rounded-lg text-secondary transition-all">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="hover:bg-surface transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 bg-surface-container rounded-none overflow-hidden flex-shrink-0">
+<img alt="Leather Oxford Shoes" class="w-full h-full object-cover" data-alt="Close-up of premium hand-crafted black leather Oxford shoes resting on a reflective dark marble surface. The lighting is dramatic, casting soft shadows that emphasize the grain of the leather and the expert stitching. The style is classic yet modern, evoking an atmosphere of uncompromising quality and timeless elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCd4faEnWEtdlwY8ZPItYQC9TMxqpK_4f0pK9GPR8WnaMJpoaUb1nP6IrjQ7GsGFqz0BCT6pf2Iy2uQnA9A3HfP9C1e2KQVbVw2m-BfKN7mgul9So3fxRv1bll-zLl3-pGWo3yQdIDBSyzlZJ85aGGHgDyP38y2vn0yfXC_dNhzkp_bfjQT207LDd6Nc7Gwo1-Cax-J41drhBeEww4VK3oC5iqpgZX4SrHztRL-IRd67ISmMxO0fdMnyTT9jpfeTTok5IClq59CD9w"/>
+</div>
+<div>
+<p class="font-bold text-primary">حذاء أوكسفورد جلدي - أسود</p>
+<p class="text-xs text-secondary">SKU: MW-3102</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md">أحذية كلاسيك</td>
+<td class="px-6 py-4 font-bold">$350</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2 py-1 bg-surface-container-high rounded text-xs font-bold">18 قطعة</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-green-700 rounded-full"></span>
+                                مفعل
+                            </span>
+</td>
+<td class="px-6 py-4 text-end">
+<div class="flex justify-end gap-2">
+<button class="p-2 hover:bg-surface-container-highest rounded-lg text-primary transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container hover:text-error rounded-lg text-secondary transition-all">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="hover:bg-surface transition-colors group opacity-75">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 bg-surface-container rounded-none overflow-hidden flex-shrink-0 grayscale">
+<img alt="Cashmere Scarf" class="w-full h-full object-cover" data-alt="A soft, navy blue cashmere scarf draped artfully over a minimalist wooden table. The surrounding environment is a bright, high-key contemporary living space with large windows and soft natural light. The photograph captures the luxury and warmth of the material through a shallow depth of field and clean, professional composition." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDjOKEzJo13iuxv-dKQ0xsiw4aIgaQQwqPFBX6OHM95jSHInvU9p1aK5PdNV0NmJIu1A_e2UxZyTiuwrJT2z9FNpbjXp2OdU5l-dzrvc_LjSgZxdQzh8ZDP76oh37-9wOYACrUs98m13Yqi4cBFuh3OiW9BxzW7xAUDUvQN5EcgFTOQ_xhAh9M96jWh6MTKzq2PtcJ3mS8KGpaz1fqv7e931NIujpIalLji1oHMWr5bmiw0D6VJKQeCp9tO8DsfFG5cUXrRDPs9pSU"/>
+</div>
+<div>
+<p class="font-bold text-primary">وشاح كشمير - كحلي</p>
+<p class="text-xs text-secondary">SKU: MW-0922</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md">إكسسوارات شتوية</td>
+<td class="px-6 py-4 font-bold">$180</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2 py-1 bg-error-container text-error rounded text-xs font-bold">0 قطعة</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-surface-container text-secondary rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-secondary rounded-full"></span>
+                                مخفي
+                            </span>
+</td>
+<td class="px-6 py-4 text-end">
+<div class="flex justify-end gap-2">
+<button class="p-2 hover:bg-surface-container-highest rounded-lg text-primary transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container hover:text-error rounded-lg text-secondary transition-all">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="hover:bg-surface transition-colors group">
+<td class="px-6 py-4">
+<div class="flex items-center gap-4">
+<div class="w-16 h-16 bg-surface-container rounded-none overflow-hidden flex-shrink-0">
+<img alt="Classic White Shirt" class="w-full h-full object-cover" data-alt="A pristine white tailored cotton shirt captured in a bright studio environment. The fabric is crisp and flawlessly ironed, showing exquisite detail in the collar and cuffs. The aesthetic is clean, sharp, and corporate, emphasizing a high-contrast minimalist lookbook style with neutral tones and sharp focus." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBA0eUzLN7V890U2KdHUGGCuOkIbkemspPARz0zzDfMj6Elya7BUPVOk7AQD9jK43My4CAVF5xUPSdDijSSxPNm61hk3BvAIMYXzGCwjx57f5vzVwrr5xCQKEvMP7H2LECysnrNqEPcSMWwpo5k6EEbsM-3PQYMCN_RvIpdCgSd2v-ZdHxFMLJEjJlFYqC7eo5saCUd1NTsu-YvKhlggWVNIQs-Lqg7-Ej_wPWkX9XZrX1UFnAZy5x0WkyQ_0rA_x8wtC6E2NDk5u8"/>
+</div>
+<div>
+<p class="font-bold text-primary">قميص قطني رسمي - أبيض</p>
+<p class="text-xs text-secondary">SKU: MW-4410</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-4 font-body-md">قمصان</td>
+<td class="px-6 py-4 font-bold">$95</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2 py-1 bg-surface-container-high rounded text-xs font-bold">124 قطعة</span>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 bg-green-50 text-green-700 rounded-full text-xs font-bold">
+<span class="w-1.5 h-1.5 bg-green-700 rounded-full"></span>
+                                مفعل
+                            </span>
+</td>
+<td class="px-6 py-4 text-end">
+<div class="flex justify-end gap-2">
+<button class="p-2 hover:bg-surface-container-highest rounded-lg text-primary transition-all">
+<span class="material-symbols-outlined">edit</span>
+</button>
+<button class="p-2 hover:bg-error-container hover:text-error rounded-lg text-secondary transition-all">
+<span class="material-symbols-outlined">delete</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+<!-- Pagination -->
+<footer class="p-6 bg-surface-container-low flex justify-between items-center border-t border-outline-variant">
+<span class="text-xs text-secondary font-label-caps uppercase">عرض 1-10 من أصل 1,284 منتج</span>
+<div class="flex gap-2">
+<button class="w-10 h-10 border border-outline-variant rounded flex items-center justify-center hover:bg-surface transition-colors">
+<span class="material-symbols-outlined rotate-180">chevron_right</span>
+</button>
+<button class="w-10 h-10 bg-primary text-on-primary rounded flex items-center justify-center font-bold">1</button>
+<button class="w-10 h-10 border border-outline-variant rounded flex items-center justify-center hover:bg-surface transition-colors">2</button>
+<button class="w-10 h-10 border border-outline-variant rounded flex items-center justify-center hover:bg-surface transition-colors">3</button>
+<button class="w-10 h-10 border border-outline-variant rounded flex items-center justify-center hover:bg-surface transition-colors">
+<span class="material-symbols-outlined rotate-180">chevron_left</span>
+</button>
+</div>
+</footer>
+</div>
+</main>
+<script>
+        // Simple micro-interactions for the table rows
+        document.querySelectorAll('tbody tr').forEach(row => {
+            row.addEventListener('mouseenter', () => {
+                row.style.transform = 'translateX(-4px)';
+                row.style.transition = 'transform 0.2s ease-out';
+            });
+            row.addEventListener('mouseleave', () => {
+                row.style.transform = 'translateX(0)';
+            });
+        });
+
+        // Search highlight interaction
+        const searchInput = document.querySelector('input[type="text"]');
+        searchInput.addEventListener('focus', () => {
+            searchInput.parentElement.classList.add('ring-2', 'ring-primary/10');
+        });
+        searchInput.addEventListener('blur', () => {
+            searchInput.parentElement.classList.remove('ring-2', 'ring-primary/10');
+        });
+    </script>
+</body></html>
